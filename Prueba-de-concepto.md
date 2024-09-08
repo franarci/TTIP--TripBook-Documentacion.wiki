@@ -4,8 +4,8 @@ Una pagina donde se pueda visualizar los viajes disponibles, ver el detalle del 
 
 # Diagrama de casos de uso:
 
-![DiagramaPOC drawio](https://github.com/user-attachments/assets/40e8713d-b0e3-4fa8-9a84-6e7b7720797f)
 
+![DiagramaPOC drawio](https://github.com/user-attachments/assets/10548daf-fdd7-4c10-9d08-2677d7829682)
 
 ##  Visualizar todos los viajes (Nuevo)
 El viajero puede acceder a una pantalla con el listado de todos los viajes disponibles.
