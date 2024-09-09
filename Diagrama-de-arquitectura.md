@@ -1,4 +1,5 @@
 # Caso de uso:Inscribir un usuario a un viaje 
 
 
-![Diagrama de arq](https://github.com/user-attachments/assets/a53560d3-df3b-4c18-9dae-fc1972b5a78c)
+
+![Diagrama de arq drawio](https://github.com/user-attachments/assets/c5a9d5c4-149b-45ba-b25e-3391c34cfcd5)
