@@ -2,4 +2,4 @@
 
 
 
-![Diagrama de arq drawio](https://github.com/user-attachments/assets/c5a9d5c4-149b-45ba-b25e-3391c34cfcd5)
+![Diagrama sin título drawio](https://github.com/user-attachments/assets/af4ac970-3d6d-4ac1-ab83-6a20b5641996)
