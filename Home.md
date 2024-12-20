@@ -5,5 +5,8 @@
 
 
 ## Objetivo
-
+ 
 TripBook tiene como objetivo servir como herramienta de gestión para quienes deseen organizar/ participar de viajes, además de proveer información sobre el estado de tal.​
+
+Frontend: https://github.com/TamaraBenitez/TTIP---TripBook-Frontend/
+Backend: https://github.com/TamaraBenitez/TTIP-TripBook-Backend/
